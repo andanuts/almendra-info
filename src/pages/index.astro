@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import CtaProductores from '../components/CtaProductores.astro';
+import { getPosts, fmtDate } from '../lib/posts.js';
+import { RUBRICAS, SITE } from '../lib/site.js';
+const posts = getPosts();
+const boletin = posts.find((p) => p.rubrica === 'boletin-semanal');
+const latest = posts.filter((p) => p !== boletin).slice(0, 6);
+const counts = Object.fromEntries(Object.keys(RUBRICAS).map((k) => [k, posts.filter((p) => p.rubrica === k).length]));
+---
+<Base description={SITE.description}>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">La almendra española, al día</p>
+      <h1>Precios, producción y mercado de la almendra en España</h1>
+      <p class="lead">Almendra.info sigue cada semana las lonjas, las cosechas, las variedades y el comercio exterior de la almendra española, con datos oficiales y fuentes citadas. Para agricultores, cooperativas, industria, compradores y todos los interesados en el sector.</p>
+      <p><a class="btn" href="/actualidad">Últimas publicaciones</a> <a class="btn btn-ghost" href="/rubrica/boletin-semanal">Boletín semanal de precios</a></p>
+    </div>
+  </section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><h2>Últimas publicaciones</h2><a href="/actualidad">Ver todas →</a></div>
+    <div class="grid">
+      {boletin && (
+        <article class="card feature">
+          <div><span class="tag">Boletín semanal</span><h3><a href={boletin.url}>{boletin.title}</a></h3><p>{boletin.description}</p><span class="meta">{fmtDate(boletin.date)}</span></div>
+          <div><a class="btn" href={boletin.url}>Leer el boletín</a></div>
+        </article>
+      )}
+      {latest.map((p) => <PostCard post={p} />)}
+    </div>
+  </div></section>
+  <section class="section"><div class="wrap"><CtaProductores /></div></section>
+  <section class="section"><div class="wrap">
+    <h2>Temas</h2>
+    <div class="pills">{Object.entries(RUBRICAS).filter(([k]) => counts[k] > 0).map(([k, r]) => <a href={`/rubrica/${k}`}>{r.nombre} ({counts[k]})</a>)}</div>
+  </div></section>
+</Base>

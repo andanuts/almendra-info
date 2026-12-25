@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import CtaProductores from '../../components/CtaProductores.astro';
+import { getPosts } from '../../lib/posts.js';
+import { RUBRICAS } from '../../lib/site.js';
+export function getStaticPaths() {
+  const posts = getPosts();
+  return Object.keys(RUBRICAS).filter((k) => posts.some((p) => p.rubrica === k)).map((slug) => ({ params: { slug } }));
+}
+const { slug } = Astro.params;
+const r = RUBRICAS[slug];
+const posts = getPosts().filter((p) => p.rubrica === slug);
+---
+<Base title={`${r.nombre}: almendra en España`} description={r.intro} breadcrumbs={[{ name: r.nombre, url: `/rubrica/${slug}` }]}>
+  <section class="section"><div class="wrap">
+    <p class="kicker">Tema</p>
+    <h1>{r.nombre}</h1>
+    <p class="lead">{r.intro}</p>
+    <div class="grid">{posts.map((p) => <PostCard post={p} />)}</div>
+  </div></section>
+  <section class="section"><div class="wrap"><CtaProductores light /></div></section>
+</Base>

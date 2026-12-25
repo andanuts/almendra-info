@@ -1,0 +1,11 @@
+---
+import { RUBRICAS } from '../lib/site.js';
+import { fmtDate } from '../lib/posts.js';
+const { post } = Astro.props;
+---
+<article class="card">
+  <a class="tag" href={`/rubrica/${post.rubrica}`}>{RUBRICAS[post.rubrica]?.nombre}</a>
+  <h3><a href={post.url}>{post.title}</a></h3>
+  <p>{post.description}</p>
+  <span class="meta">{fmtDate(post.date)} · {Math.max(1, Math.round(post.words / 220))} min de lectura</span>
+</article>

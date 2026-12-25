@@ -1,0 +1,83 @@
+---
+import { SITE, NAV } from '../lib/site.js';
+import '../styles/global.css';
+const { title, description = SITE.description, path = Astro.url.pathname, type = 'website', jsonld = [], noindex = false, image = '/og-almendra.png', breadcrumbs = [] } = Astro.props;
+const canonical = new URL(path.replace(/\.html$/, ''), SITE.url).href;
+const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
+const ogImage = new URL(image, SITE.url).href;
+const ld = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url, inLanguage: 'es' },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, url: SITE.url, logo: `${SITE.url}/favicon.svg` },
+  ...(breadcrumbs.length ? [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ name: 'Inicio', url: '/' }, ...breadcrumbs].map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.name, item: new URL(b.url, SITE.url).href })) }] : []),
+  ...jsonld,
+];
+const current = Astro.url.pathname;
+---
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  <meta property="og:site_name" content={SITE.name} />
+  <meta property="og:locale" content={SITE.locale} />
+  <meta property="og:type" content={type} />
+  <meta property="og:title" content={title || SITE.name} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="alternate" type="application/rss+xml" title="Almendra.info" href="/rss.xml" />
+  <slot name="head" />
+  {ld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Almendra.info, inicio">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3c6 4 10 10 10 16a10 10 0 0 1-20 0C6 13 10 7 16 3z" fill="#a8743f"/><path d="M16 7c-2 5-2 13 0 20" stroke="#f6efe4" stroke-width="1.6" fill="none"/></svg>
+        <span>Almendra<span class="dot">.info</span></span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        {NAV.map((n) => <a href={n.href} aria-current={current.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
+        <a class="btn btn-small" href="/productores-y-proveedores">Productores y proveedores</a>
+      </nav>
+    </div>
+  </header>
+  {breadcrumbs.length > 0 && (
+    <nav class="wrap crumbs" aria-label="Migas de pan">
+      <a href="/">Inicio</a>{breadcrumbs.map((b, i) => <><span aria-hidden="true">›</span>{i < breadcrumbs.length - 1 ? <a href={b.url}>{b.name}</a> : <span>{b.name}</span>}</>)}
+    </nav>
+  )}
+  <main id="main"><slot /></main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="brand-foot">Almendra.info</p>
+        <p>{SITE.tagline}. Información independiente, con fuentes citadas en cada artículo.</p>
+        <p class="counter" data-counter hidden>Visitas: <span></span></p>
+      </div>
+      <div>
+        <p class="foot-title">Secciones</p>
+        <a href="/actualidad">Actualidad</a><a href="/rubrica/boletin-semanal">Boletín semanal</a><a href="/rubrica/sector-y-guias">Sector y guías</a><a href="/rss.xml">RSS</a>
+      </div>
+      <div>
+        <p class="foot-title">Almendra.info</p>
+        <a href="/sobre-almendra-info">Sobre Almendra.info</a><a href="/contacto">Contacto</a><a href="/productores-y-proveedores">Productores y proveedores</a><a href="/colaboraciones-y-publicidad">Colaboraciones y publicidad</a>
+      </div>
+    </div>
+    <div class="wrap foot-bottom">
+      <span>© {new Date().getFullYear()} Almendra.info</span>
+      <span>Un proyecto de <a href="/autor/med-adel">Med Adel</a> · <a href={SITE.proUrl} rel="noopener">andanuts.com</a></span>
+    </div>
+  </footer>
+  <script is:inline>
+    (function(){var el=document.querySelector('[data-counter]');if(!el)return;fetch('/api/visitas',{method:'POST'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d&&d.total){el.querySelector('span').textContent=d.total.toLocaleString('es-ES');el.hidden=false}}).catch(function(){})})();
+  </script>
+</body>
+</html>

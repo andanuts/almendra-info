@@ -1,0 +1,14 @@
+---
+const { tipo, submit = 'Enviar' } = Astro.props;
+const sitekey = import.meta.env.PUBLIC_TURNSTILE_SITEKEY;
+---
+<form class="form" method="post" action="/api/formulario">
+  <input type="hidden" name="tipo" value={tipo} />
+  <label class="hp" aria-hidden="true">No rellenar <input name="website" tabindex="-1" autocomplete="off" /></label>
+  <slot />
+  <label class="check"><input type="checkbox" name="rgpd" required /> <span>He leído la información sobre protección de datos y acepto que Almendra.info trate mis datos para responder a mi mensaje.</span></label>
+  {sitekey && <div class="cf-turnstile" data-sitekey={sitekey}></div>}
+  <button class="btn" type="submit">{submit}</button>
+  <p class="note">Sus datos se usan solo para responder a su mensaje y no se ceden a terceros sin su consentimiento.</p>
+</form>
+{sitekey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}

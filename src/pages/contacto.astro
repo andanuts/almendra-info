@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import Form from '../components/Form.astro';
+---
+<Base title="Contacto" description="Contacte con Almendra.info: preguntas, sugerencias, informaciones sobre el sector de la almendra en España." breadcrumbs={[{ name: 'Contacto', url: '/contacto' }]}>
+  <section class="section"><div class="wrap" style="max-width:820px">
+    <h1>Contacto</h1>
+    <p class="lead">¿Una pregunta, una corrección, una información sobre el sector? Escríbanos. Para ofertas de almendra, use el formulario de <a href="/productores-y-proveedores">productores y proveedores</a>; para publicidad, el de <a href="/colaboraciones-y-publicidad">colaboraciones</a>.</p>
+    <Form tipo="contacto">
+      <div class="row"><label>Nombre<input name="nombre" required autocomplete="name" /></label><label>Correo electrónico<input type="email" name="email" required autocomplete="email" /></label></div>
+      <label>Asunto<input name="asunto" /></label>
+      <label>Mensaje<textarea name="mensaje" required></textarea></label>
+    </Form>
+  </div></section>
+</Base>

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { getPosts } from '../lib/posts.js';
+import { RUBRICAS } from '../lib/site.js';
+const posts = getPosts();
+---
+<Base title="Actualidad de la almendra española" description="Todas las publicaciones de Almendra.info: boletines de precios, noticias, análisis y guías sobre la almendra en España." breadcrumbs={[{ name: 'Actualidad', url: '/actualidad' }]}>
+  <section class="section"><div class="wrap">
+    <h1>Actualidad</h1>
+    <p class="note">Todas nuestras publicaciones, de la más reciente a la más antigua. Filtre por tema:</p>
+    <div class="pills">{Object.entries(RUBRICAS).filter(([k]) => posts.some((p) => p.rubrica === k)).map(([k, r]) => <a href={`/rubrica/${k}`}>{r.nombre}</a>)}</div>
+    <div class="grid" style="margin-top:24px">{posts.map((p) => <PostCard post={p} />)}</div>
+  </div></section>
+</Base>

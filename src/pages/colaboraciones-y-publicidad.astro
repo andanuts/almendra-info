@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import Form from '../components/Form.astro';
+---
+<Base title="Colaboraciones y publicidad" description="Colabore con Almendra.info: artículos patrocinados, enlaces de socios y presencia para empresas del sector de la almendra y los frutos secos." breadcrumbs={[{ name: 'Colaboraciones y publicidad', url: '/colaboraciones-y-publicidad' }]}>
+  <section class="section"><div class="wrap" style="max-width:820px">
+    <h1>Colaboraciones y publicidad</h1>
+    <p class="lead">Almendra.info se dirige a profesionales de la almendra en España y a compradores internacionales interesados en la almendra española. Ofrecemos varias formas de colaboración, siempre identificadas claramente para el lector.</p>
+    <ul>
+      <li><b>Contenido patrocinado</b>: artículos sobre su empresa, producto o servicio, señalados como «Contenido patrocinado».</li>
+      <li><b>Enlaces de socios</b>: presencia en nuestras guías cuando aporta valor al lector, con enlaces marcados como patrocinados.</li>
+      <li><b>Destacados</b>: presencia de su empresa en secciones temáticas.</li>
+      <li><b>Información y datos</b>: colaboración con organizaciones, lonjas o centros de investigación.</li>
+    </ul>
+    <p class="note">La línea editorial es independiente: los contenidos patrocinados se identifican siempre y nunca modifican los datos de nuestros artículos.</p>
+    <h2>Solicitar información</h2>
+    <Form tipo="colaboracion">
+      <div class="row"><label>Nombre<input name="nombre" required /></label><label>Empresa<input name="empresa" required /></label></div>
+      <div class="row"><label>Correo electrónico<input type="email" name="email" required /></label><label>Sitio web<input name="web" /></label></div>
+      <label>Tipo de colaboración<select name="formato"><option>Contenido patrocinado</option><option>Enlace de socio</option><option>Destacado</option><option>Información y datos</option><option>Otro</option></select></label>
+      <label>Mensaje<textarea name="mensaje" required></textarea></label>
+    </Form>
+  </div></section>
+</Base>

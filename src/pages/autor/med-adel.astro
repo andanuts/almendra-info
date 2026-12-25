@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getPosts } from '../../lib/posts.js';
+import { SITE } from '../../lib/site.js';
+const posts = getPosts().slice(0, 6);
+const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: 'Med Adel', url: `${SITE.url}/autor/med-adel`, sameAs: [SITE.proUrl], knowsAbout: ['Almendra', 'Frutos secos', 'Comercio internacional'] }];
+---
+<Base title="Med Adel, autor de Almendra.info" description="Med Adel, autor de Almendra.info: más de 18 años de experiencia en el comercio internacional de frutos secos y almendra." jsonld={ld} breadcrumbs={[{ name: 'Med Adel', url: '/autor/med-adel' }]}>
+  <section class="section"><div class="wrap" style="max-width:760px">
+    <h1>Med Adel</h1>
+    <p class="lead">Fundador y autor de Almendra.info.</p>
+    <p>Med Adel cuenta con más de 18 años de experiencia en el comercio internacional de frutos secos, en particular de la almendra, entre España, California, Europa, el Magreb, Oriente Medio y Asia. Escribe sobre el mercado, la producción y la calidad de la almendra española con una mirada práctica, la de quien compra y vende almendra cada día.</p>
+    <p>Sitio profesional: <a href={SITE.proUrl} rel="noopener">andanuts.com</a></p>
+    <h2>Últimos artículos</h2>
+  </div><div class="wrap"><div class="grid">{posts.map((p) => <PostCard post={p} />)}</div></div></section>
+</Base>

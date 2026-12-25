@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Form from '../components/Form.astro';
+---
+<Base title="Productores y proveedores de almendra: colabore con nosotros" description="¿Produce o comercializa almendra en España? Agricultores, cooperativas, descascaradoras y proveedores: envíenos su oferta, información de mercado o una propuesta de colaboración." breadcrumbs={[{ name: 'Productores y proveedores', url: '/productores-y-proveedores' }]}>
+  <section class="section"><div class="wrap" style="max-width:820px">
+    <p class="kicker">Colabore con nosotros</p>
+    <h1>¿Produce o comercializa almendra en España?</h1>
+    <p class="lead">Almendra.info está en contacto con compradores e industriales de España y del extranjero. Si es <b>agricultor, cooperativa, descascaradora, transformador o proveedor</b> de almendra, preséntese: envíenos su oferta, una información de mercado o cualquier propuesta de colaboración, en especial comercial.</p>
+    <ul>
+      <li>Ofertas de almendra en cáscara o en grano, convencional o ecológica.</li>
+      <li>Disponibilidad de variedades concretas (Marcona, Largueta, Guara, Belona, Soleta, Vairo, Lauranne…).</li>
+      <li>Información de campaña, precios o cosecha de su zona.</li>
+      <li>Propuestas de colaboración de cualquier tipo.</li>
+    </ul>
+    <p class="note">Las propuestas comerciales se estudian con Andanuts, empresa de intermediación de frutos secos con sede en Alicante.</p>
+    <h2>Formulario de oferta o propuesta</h2>
+    <Form tipo="productor" submit="Enviar mi propuesta">
+      <div class="row"><label>Nombre y apellidos<input name="nombre" required autocomplete="name" /></label><label>Empresa o explotación<input name="empresa" /></label></div>
+      <div class="row"><label>Correo electrónico<input type="email" name="email" required autocomplete="email" /></label><label>Teléfono / WhatsApp<input name="telefono" autocomplete="tel" /></label></div>
+      <div class="row">
+        <label>Tipo de actor<select name="actor"><option>Agricultor</option><option>Cooperativa</option><option>Descascaradora / partidor</option><option>Industria / transformador</option><option>Proveedor / comerciante</option><option>Otro</option></select></label>
+        <label>Provincia<input name="provincia" /></label>
+      </div>
+      <div class="row"><label>Variedad(es)<input name="variedad" placeholder="Marcona, Guara…" /></label><label>Presentación<select name="presentacion"><option>En grano</option><option>En cáscara</option><option>Ambas</option></select></label></div>
+      <div class="row"><label>Calibre<input name="calibre" placeholder="Ej. 14/16" /></label><label>Tipo<select name="tipo_cultivo"><option>Convencional</option><option>Ecológica</option></select></label></div>
+      <div class="row"><label>Volumen disponible (kg o t)<input name="volumen" /></label><label>Plazo de entrega<input name="plazo" /></label></div>
+      <label>Precio orientativo (opcional)<input name="precio" /></label>
+      <label>Mensaje o propuesta<textarea name="mensaje" required></textarea></label>
+    </Form>
+  </div></section>
+</Base>
