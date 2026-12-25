@@ -1,14 +1,17 @@
 ---
+// Formularios enviados con Web3Forms (la clave de acceso es pública por diseño: solo permite enviar mensajes a la dirección configurada en Web3Forms).
 const { tipo, submit = 'Enviar' } = Astro.props;
-const sitekey = import.meta.env.PUBLIC_TURNSTILE_SITEKEY;
+const SUBJECTS = { contacto: 'Contacto', productor: 'Productor / proveedor', colaboracion: 'Colaboración / publicidad' };
 ---
-<form class="form" method="post" action="/api/formulario">
-  <input type="hidden" name="tipo" value={tipo} />
-  <label class="hp" aria-hidden="true">No rellenar <input name="website" tabindex="-1" autocomplete="off" /></label>
+<form class="form" method="post" action="https://api.web3forms.com/submit">
+  <input type="hidden" name="access_key" value="8d5b0a04-70f6-4b77-ad56-5e23409ee738" />
+  <input type="hidden" name="subject" value={`[Almendra.info] ${SUBJECTS[tipo] || 'Contacto'}`} />
+  <input type="hidden" name="from_name" value="Almendra.info" />
+  <input type="hidden" name="formulario" value={SUBJECTS[tipo] || 'Contacto'} />
+  <input type="hidden" name="redirect" value="https://www.almendra.info/gracias" />
+  <input type="checkbox" name="botcheck" class="hp" style="display:none" tabindex="-1" autocomplete="off" />
   <slot />
-  <label class="check"><input type="checkbox" name="rgpd" required /> <span>He leído la información sobre protección de datos y acepto que Almendra.info trate mis datos para responder a mi mensaje.</span></label>
-  {sitekey && <div class="cf-turnstile" data-sitekey={sitekey}></div>}
+  <label class="check"><input type="checkbox" name="rgpd" value="aceptado" required /> <span>He leído la información sobre protección de datos y acepto que Almendra.info trate mis datos para responder a mi mensaje.</span></label>
   <button class="btn" type="submit">{submit}</button>
   <p class="note">Sus datos se usan solo para responder a su mensaje y no se ceden a terceros sin su consentimiento.</p>
 </form>
-{sitekey && <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>}
