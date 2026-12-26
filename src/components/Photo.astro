@@ -6,6 +6,6 @@ const im = getImg(k, width);
 {im && (
   <figure class={cls}>
     <img src={im.src} alt={im.alt} loading={eager ? 'eager' : 'lazy'} decoding="async" width="1200" height="675" />
-    <figcaption>{im.alt}. Foto: <a href={im.page} rel="noopener">{im.credit} / Wikimedia Commons</a>{im.licurl ? <>, <a href={im.licurl} rel="noopener license">{im.lic}</a></> : <>, {im.lic}</>}</figcaption>
+    <figcaption>{im.alt}. Foto: <a href={im.page} rel="noopener">{im.credit}</a>{im.licurl ? <>, <a href={im.licurl} rel="noopener license">{im.lic}</a></> : <>, {im.lic}</>}</figcaption>
   </figure>
 )}

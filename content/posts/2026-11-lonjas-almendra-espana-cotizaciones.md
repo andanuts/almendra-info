@@ -7,7 +7,7 @@ rubrica: mercado-y-precios
 tags: ["Lonjas", "Cotizaciones", "Precios", "Mercado", "Guías"]
 permalink: /2026/11/lonjas-almendra-espana-cotizaciones.html
 author: Med Adel
-image: formas
+image: cuenco
 ---
 <p><b>Cada semana, varias lonjas españolas publican los precios de referencia de la almendra.</b> Son la principal fuente pública para saber cuánto se paga la almendra en origen, pero sus tablillas pueden resultar confusas: precios en grano o en cáscara, variedades distintas según la región, sesiones en días diferentes y cotizaciones que no siempre coinciden. Esta guía explica cómo funcionan las lonjas de la almendra en España y cómo leer correctamente sus cotizaciones.</p>
 

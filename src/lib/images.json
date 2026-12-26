@@ -26,5 +26,37 @@
   "credit": "Iifar",
   "lic": "CC BY-SA",
   "licurl": ""
+ },
+ "valencia": {
+  "url": "https://pd.w.org/2024/03/20265e48c98e36fc6.56258237.jpg",
+  "page": "https://wordpress.org/photos/photo/20265e48c9/",
+  "alt": "Almendro en flor junto a un camino en Fontanars dels Alforins (Valencia)",
+  "credit": "Alvaro Gómez / WordPress Photos",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "cielo": {
+  "url": "https://pd.w.org/2024/05/946663dd7f66b00c9.07436739.jpg",
+  "page": "https://wordpress.org/photos/photo/946663dd7f/",
+  "alt": "Almendro empezando a florecer",
+  "credit": "Nilo Velez / WordPress Photos",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "turron": {
+  "url": "https://pd.w.org/2023/11/844654a18ef61d839.01794920.jpg",
+  "page": "https://wordpress.org/photos/photo/844654a18e/",
+  "alt": "Turrones de almendra en una tienda",
+  "credit": "Javier Casares / WordPress Photos",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "cuenco": {
+  "url": "https://pd.w.org/2026/09/7936ab673f9cd56e1.09296164.jpg",
+  "page": "https://wordpress.org/photos/photo/7936ab673f/",
+  "alt": "Cuenco con almendras y nueces",
+  "credit": "Dilip Modhavadiya / WordPress Photos",
+  "lic": "CC0",
+  "licurl": "https://creativecommons.org/publicdomain/zero/1.0/"
  }
 }

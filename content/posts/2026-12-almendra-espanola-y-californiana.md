@@ -7,7 +7,7 @@ rubrica: variedades
 tags: ["Guías", "California", "Mercado", "Variedades", "Comercio exterior"]
 permalink: /2026/12/almendra-espanola-y-californiana.html
 author: Med Adel
-image: formas
+image: turron
 ---
 <p>California y España son dos referencias ineludibles en el mercado mundial de la almendra, pero no juegan en la misma liga ni con las mismas reglas. California domina el volumen y marca el precio internacional; España ocupa un lugar propio, con variedades diferenciadas, una fuerte presencia del secano y una industria de transformación que también compra almendra americana. Esta guía compara ambos orígenes en producción, superficie, variedades, calidad y mercados, con los datos más recientes disponibles.</p>
 

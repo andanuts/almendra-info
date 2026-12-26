@@ -7,7 +7,7 @@ rubrica: boletin-semanal
 tags: ["Boletín semanal", "Cotizaciones", "Lonjas", "Precios", "California"]
 permalink: /2026/12/boletin-almendra-semana-51-2026.html
 author: Med Adel
-image: formas
+image: cuenco
 ---
 <p>Las lonjas españolas encaran las últimas semanas del año con precios prácticamente congelados: Albacete y Córdoba repiten todas sus cotizaciones y la Lonja de Reus solo anota ligeras subidas de cinco céntimos en Marcona, Vairo y Lauranne. En California, el informe de noviembre del Almond Board confirma una cosecha que crece menos de lo previsto y muestra el primer descenso mensual de las exportaciones en lo que va de campaña.</p>
 
