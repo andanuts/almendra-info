@@ -9,7 +9,7 @@ permalink: /2026/12/normas-recepcion-almendra-espana.html
 author: Med Adel
 image: null
 ---
-<p><b>¿Con cuánta humedad se puede entregar la almendra? ¿Cuántas gemelas se toleran en una partida de Guara? ¿Qué pasa si aparece una almendra amarga?</b> Las respuestas están en las <b>normas de recepción de almendra</b> que pactan las organizaciones del sector en España. No son una ley, sino un acuerdo interprofesional que sirve de referencia para la inmensa mayoría de las operaciones entre agricultores, cooperativas, descascaradores y comercializadores. Esta guía resume qué dicen, quién las firma y por qué importan a la hora de comprar o vender almendra española.</p>
+<p>La humedad máxima para entregar la almendra, las gemelas que se toleran en una partida de Guara o lo que ocurre si aparece una almendra amarga: todo eso está en las <b>normas de recepción de almendra</b> que pactan las organizaciones del sector en España. No son una ley, sino un acuerdo interprofesional que sirve de referencia para la inmensa mayoría de las operaciones entre agricultores, cooperativas, descascaradores y comercializadores. Esta guía resume qué dicen, quién las firma y por qué importan a la hora de comprar o vender almendra española.</p>
 
 <h2>Dos normas para dos momentos de la cadena</h2>
 
