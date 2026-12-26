@@ -57,3 +57,7 @@ main{min-height:60vh}
 .hero-photo{background-size:cover;background-position:center;color:#fff;border-bottom:0}.hero-photo h1,.hero-photo .lead{color:#fff}.hero-photo .lead{color:#f3e9da}.hero-photo .kicker{color:#cfe3a6}
 .hero-photo .wrap{padding-top:70px;padding-bottom:40px}.hero-photo .btn-ghost{color:#fff!important;border-color:#fff}.hero-credit{font-size:.72rem;opacity:.8;margin-top:28px}.hero-credit a{color:#fff}
 .feature .thumb{display:none}
+.hero-photo{background-color:#6d5a3f}
+.hero-photo h1,.hero-photo p.lead,.hero-photo .kicker,.hero-photo .hero-credit{text-shadow:0 1px 3px rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.35)}
+.hero-photo p.lead{color:#fffaf0;font-weight:500}
+.hero-photo .kicker{color:#e4f2c4}

@@ -12,7 +12,7 @@ const latest = posts.filter((p) => p !== boletin).slice(0, 6);
 const counts = Object.fromEntries(Object.keys(RUBRICAS).map((k) => [k, posts.filter((p) => p.rubrica === k).length]));
 ---
 <Base description={SITE.description}>
-  <section class="hero hero-photo" style={`background-image:linear-gradient(90deg,rgba(43,33,24,.88) 0%,rgba(43,33,24,.6) 55%,rgba(43,33,24,.15) 100%),url("${hero.src}")`}>
+  <section class="hero hero-photo" style={`background-image:linear-gradient(90deg,rgba(30,22,15,.62) 0%,rgba(30,22,15,.38) 45%,rgba(30,22,15,0) 80%),url("${hero.src}")`}>
     <div class="wrap">
       <p class="kicker">La almendra española, al día</p>
       <h1>Precios, producción y mercado de la almendra en España</h1>
