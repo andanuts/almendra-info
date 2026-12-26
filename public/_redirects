@@ -33,4 +33,3 @@
 /search /actualidad 302
 /sitemap.xml /sitemap-index.xml 301
 /atom.xml /rss.xml 301
-/feeds/posts/default?alt=rss /rss.xml 301
