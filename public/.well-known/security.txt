@@ -1,0 +1,5 @@
+Contact: mailto:info@almendra.info
+Contact: https://www.almendra.info/contacto
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: es, en, fr
+Canonical: https://www.almendra.info/.well-known/security.txt
