@@ -2,12 +2,14 @@
 # Uso: text2post.py fuente.txt salida.md --id X --title ... (frontmatter pasado por JSON)
 import re, sys, json, html
 src, out, meta = sys.argv[1], sys.argv[2], json.loads(sys.argv[3])
-H2, LIST_BLOCKS, RENAME = set(meta.get('h2', [])), meta.get('lists', []), meta.get('rename', {})
+H2, H3, LIST_BLOCKS, RENAME = set(meta.get('h2', [])), set(meta.get('h3', [])), meta.get('lists', []), meta.get('rename', {})
 lines = open(src, encoding='utf-8').read().split('\n')[1:]  # primera línea = título
 def inline(s):
     s = html.escape(s, quote=False)
     return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', s)
 outp, i, in_sources = [], 0, False
+for a, b in meta.get('replace', {}).items():
+    lines = [x.replace(a, b) for x in lines]
 lines = [l.rstrip() for l in lines]
 while i < len(lines):
     l = lines[i].strip()
@@ -21,6 +23,8 @@ while i < len(lines):
         i += 1; continue
     if l in H2 or lines[i].strip() in H2:
         outp.append(f'<h2>{inline(l)}</h2>'); i += 1; continue
+    if l in H3:
+        outp.append(f'<h3>{inline(l)}</h3>'); i += 1; continue
     if '\t' in l:  # tabla
         rows = []
         while i < len(lines) and '\t' in lines[i]: rows.append(lines[i].split('\t')); i += 1
