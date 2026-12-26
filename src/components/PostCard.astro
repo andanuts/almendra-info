@@ -1,9 +1,12 @@
 ---
 import { RUBRICAS } from '../lib/site.js';
 import { fmtDate } from '../lib/posts.js';
+import { getImg } from '../lib/img.js';
 const { post } = Astro.props;
+const im = post.image ? getImg(post.image, 640) : null;
 ---
 <article class="card">
+  {im && <a href={post.url} class="thumb" tabindex="-1" aria-hidden="true"><img src={im.src} alt="" loading="lazy" decoding="async" width="640" height="360" /></a>}
   <a class="tag" href={`/rubrica/${post.rubrica}`}>{RUBRICAS[post.rubrica]?.nombre}</a>
   <h3><a href={post.url}>{post.title}</a></h3>
   <p>{post.description}</p>

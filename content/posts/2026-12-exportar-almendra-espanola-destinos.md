@@ -7,7 +7,7 @@ rubrica: comercio-exterior
 tags: ["Comercio exterior", "Exportación", "Guías", "Mercado", "China"]
 permalink: /2026/12/exportar-almendra-espanola-destinos.html
 author: Med Adel
-image: null
+image: formas
 ---
 <p>España no solo produce almendra: también la exporta, la importa, la transforma y la reexporta. Con una cosecha récord prevista para la campaña 2026/27, el comercio exterior vuelve a estar en el centro de la estrategia del sector. Esta guía resume las cifras de la última campaña, los principales destinos, el peso de los mercados fuera de la Unión Europea y los requisitos que deben cumplir los exportadores, con especial atención al caso de China.</p>
 

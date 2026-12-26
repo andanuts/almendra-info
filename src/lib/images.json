@@ -1,0 +1,30 @@
+{
+ "alora": {
+  "f": "Almendros_Álora.jpg",
+  "alt": "Almendros en flor en Álora (Málaga)",
+  "credit": "teclasorg (Flickr)",
+  "lic": "CC BY 2.0",
+  "licurl": "https://creativecommons.org/licenses/by/2.0/"
+ },
+ "uruena": {
+  "f": "Urueña_almendro1_lou.jpg",
+  "alt": "Almendro en flor cerca de Urueña (Valladolid)",
+  "credit": "Nicolás Pérez",
+  "lic": "CC BY-SA 3.0",
+  "licurl": "https://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ "formas": {
+  "f": "Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
+  "alt": "Almendra en cáscara, cáscara partida, almendra en grano y almendra repelada",
+  "credit": "Iifar",
+  "lic": "CC BY-SA",
+  "licurl": ""
+ },
+ "dobles": {
+  "f": "Almond_with_two_kernels.jpg",
+  "alt": "Almendra con dos granos dentro de la misma cáscara",
+  "credit": "Iifar",
+  "lic": "CC BY-SA",
+  "licurl": ""
+ }
+}

@@ -7,7 +7,7 @@ rubrica: boletin-semanal
 tags: ["Boletín semanal", "Cotizaciones", "Precios", "Lonjas", "Mercado"]
 permalink: /2026/12/boletin-almendra-semana-49-2026.html
 author: Med Adel
-image: null
+image: alora
 ---
 <p>La almendra cierra la primera semana de diciembre con un mercado estable. Las principales lonjas españolas mantienen sus cotizaciones o registran ajustes de apenas uno o dos céntimos, en un contexto de récord de producción nacional y de una campaña navideña ya avanzada. Este es el primer boletín semanal de Almendra.info, que resume cada viernes la evolución de los precios en origen.</p>
 <h2>Resumen de la semana</h2>

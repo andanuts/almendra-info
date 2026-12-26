@@ -7,7 +7,7 @@ rubrica: variedades
 tags: ["Variedades", "Guías", "Marcona", "Mejora genética", "Producción"]
 permalink: /2026/12/variedades-almendra-espana-guia.html
 author: Med Adel
-image: null
+image: uruena
 ---
 <p><b>Marcona, Largueta, Guara, Soleta, Belona, Lauranne, Vairo…</b> Las variedades de almendra españolas determinan el precio en lonja, el uso industrial del grano y la rentabilidad de una plantación. En las últimas dos décadas el mapa varietal de España ha cambiado por completo: las variedades tradicionales han cedido terreno ante nuevas obtenciones autofértiles y de floración tardía, desarrolladas en gran parte por centros públicos de investigación españoles. Esta guía repasa las principales variedades y lo que conviene saber de cada una desde el punto de vista del mercado.</p>
 

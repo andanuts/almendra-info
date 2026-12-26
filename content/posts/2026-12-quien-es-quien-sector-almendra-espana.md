@@ -7,7 +7,7 @@ rubrica: sector-y-guias
 tags: ["Guías", "Sector", "Asociaciones", "Comercialización", "Investigación"]
 permalink: /2026/12/quien-es-quien-sector-almendra-espana.html
 author: Med Adel
-image: null
+image: uruena
 ---
 <p>Detrás de cada cifra de cosecha, cada norma de calidad y cada cotización de lonja hay una organización. El sector español de la almendra está articulado por asociaciones de exportadores, productores, descascaradores y cooperativas, por las organizaciones agrarias, por las administraciones públicas y por una red de centros de investigación de referencia mundial. Esta guía presenta a los principales actores, su papel y la información que publican, para que productores, compradores y analistas sepan a quién seguir y a quién dirigirse.</p>
 <h2>1. Las organizaciones de la cadena de valor</h2>

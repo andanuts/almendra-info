@@ -7,7 +7,7 @@ rubrica: sector-y-guias
 tags: ["Guías", "Glosario", "Variedades", "Calidad", "Mercado"]
 permalink: /2026/12/glosario-de-la-almendra-los-terminos.html
 author: Med Adel
-image: null
+image: formas
 ---
 <p>Comuna, «14/16», rendimiento al partido, escandallo… El mercado de la almendra tiene su propio vocabulario, y no siempre es fácil de entender para quien llega al sector, ya sea agricultor, comprador, estudiante o importador. Este glosario reúne los términos más usados en España, con enlaces a nuestras guías para profundizar. Lo iremos ampliando con cada nueva publicación.</p>
 

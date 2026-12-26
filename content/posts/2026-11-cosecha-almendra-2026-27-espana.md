@@ -7,7 +7,7 @@ rubrica: produccion-y-cosecha
 tags: ["Campaña 2026/27", "Comercio exterior", "MAPA", "Mercado", "Producción"]
 permalink: /2026/11/cosecha-almendra-2026-27-espana.html
 author: Med Adel
-image: null
+image: alora
 ---
 <p>España se encamina hacia la mayor cosecha de almendra de su historia. El Ministerio de Agricultura, Pesca y Alimentación (MAPA) prevé para la campaña 2026/2027 una producción de 462.673 toneladas de almendra con cáscara, un 2,7 % más que la campaña anterior y un 32,4 % por encima de la media de las últimas cinco. Las cifras se presentaron el 5 de noviembre de 2026 en la mesa sectorial de frutos secos, junto con el balance de la campaña 2025/2026, que ya había marcado un máximo. Analizamos los datos y lo que significan para productores, industria y compradores.</p>
 <h2>Una previsión récord sobre una campaña ya excepcional</h2>

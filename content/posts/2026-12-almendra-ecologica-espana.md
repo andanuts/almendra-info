@@ -7,7 +7,7 @@ rubrica: almendra-ecologica
 tags: ["Almendra ecológica", "Mercado", "Precios", "Producción", "Guías"]
 permalink: /2026/12/almendra-ecologica-espana.html
 author: Med Adel
-image: null
+image: uruena
 ---
 <p>España es el gran productor mundial de almendra ecológica, y el segmento no deja de crecer. Según el Ministerio de Agricultura, la superficie de almendro en ecológico aumentó un 29 % en la campaña 2025/26, y en las lonjas la almendra ecológica cotiza hoy alrededor de 2,60 euros por kilo de grano por encima de la convencional. Esta guía repasa las cifras de superficie, las regiones productoras, la evolución de los precios y las claves del mercado de la almendra ecológica española.</p>
 <h2>Una superficie en fuerte crecimiento</h2>

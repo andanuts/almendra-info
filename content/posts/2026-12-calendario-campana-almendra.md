@@ -7,7 +7,7 @@ rubrica: produccion-y-cosecha
 tags: ["Guías", "Campaña", "Floración", "Cosecha", "Mercado"]
 permalink: /2026/12/calendario-campana-almendra.html
 author: Med Adel
-image: null
+image: alora
 ---
 <p>El mercado de la almendra tiene un ritmo propio. Los precios no reaccionan igual en enero, cuando los árboles empiezan a florecer, que en septiembre, cuando la cosecha llega a los almacenes. Conocer ese calendario ayuda a entender por qué una helada en marzo puede mover las cotizaciones, por qué los datos de mayo se siguen con tanta atención o por qué la actividad de las lonjas se ralentiza en determinadas semanas. Esta guía recorre, mes a mes, la campaña de la almendra en España, desde la floración hasta la comercialización, junto con las principales citas estadísticas y de mercado.</p>
 

@@ -7,7 +7,7 @@ rubrica: calidad-y-normas
 tags: ["Calidad", "Normas", "Comercialización", "Guías", "Investigación"]
 permalink: /2026/12/almendra-amarga-que-es-por-que-se.html
 author: Med Adel
-image: null
+image: dobles
 ---
 <p><b>Basta un pequeño porcentaje de almendra amarga para que un cliente rechace un lote entero de almendra dulce.</b> La almendra amarga es uno de los problemas de calidad más antiguos del sector español y, a la vez, uno de los menos conocidos fuera de él. Esta guía explica de dónde sale, por qué es un riesgo comercial y sanitario, qué dicen las normas y cómo la detecta hoy la industria.</p>
 

@@ -7,7 +7,7 @@ rubrica: produccion-y-cosecha
 tags: ["Guías", "Producción", "Estadísticas", "Campaña 2026/27", "MAPA"]
 permalink: /2026/12/almendra-en-grano-o-en-cascara.html
 author: Med Adel
-image: null
+image: formas
 ---
 <p>La cantidad de almendra que produce España depende de a quién se pregunte y, sobre todo, de en qué unidad se responda. En los últimos meses se han publicado tres cifras para la campaña 2026/27 que, a primera vista, parecen incompatibles: 146.000 toneladas, 135.250 toneladas y 462.673 toneladas. Las tres pueden ser razonables a la vez, porque no miden lo mismo. Las dos primeras están expresadas en almendra en grano; la tercera, en almendra en cáscara.</p>
 <p>Esta guía explica la diferencia entre ambas unidades, el coeficiente oficial que se utiliza para pasar de una a otra, qué es el rendimiento al partido y cómo leer correctamente las estadísticas de producción, comercio exterior y precios del sector.</p>

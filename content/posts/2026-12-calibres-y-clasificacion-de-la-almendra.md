@@ -7,7 +7,7 @@ rubrica: calidad-y-normas
 tags: ["Guías", "Calidad", "Calibres", "Comercialización", "California"]
 permalink: /2026/12/calibres-y-clasificacion-de-la-almendra.html
 author: Med Adel
-image: null
+image: formas
 ---
 <p>Dos lotes de la misma variedad pueden tener precios muy distintos. La diferencia está en el calibre, en la proporción de granos rotos, dobles o dañados y en la homogeneidad del lote. Por eso, en cualquier oferta de almendra en grano aparecen siglas y cifras como «Marcona 14/16», «Guara S/14», «Nonpareil 23/25 Extra No.&nbsp;1» o «SSR 27/30». Esta guía explica cómo se mide y se clasifica la almendra en grano en el mercado español y en el californiano, y qué normas sirven de referencia en el comercio internacional.</p>
 

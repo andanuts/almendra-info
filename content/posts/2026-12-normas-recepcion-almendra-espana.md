@@ -7,7 +7,7 @@ rubrica: calidad-y-normas
 tags: ["Normas", "Calidad", "Guías", "Comercialización", "Almendra en grano"]
 permalink: /2026/12/normas-recepcion-almendra-espana.html
 author: Med Adel
-image: null
+image: dobles
 ---
 <p>La humedad máxima para entregar la almendra, las gemelas que se toleran en una partida de Guara o lo que ocurre si aparece una almendra amarga: todo eso está en las <b>normas de recepción de almendra</b> que pactan las organizaciones del sector en España. No son una ley, sino un acuerdo interprofesional que sirve de referencia para la inmensa mayoría de las operaciones entre agricultores, cooperativas, descascaradores y comercializadores. Esta guía resume qué dicen, quién las firma y por qué importan a la hora de comprar o vender almendra española.</p>
 

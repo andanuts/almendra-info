@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import PostCard from '../components/PostCard.astro';
 import CtaProductores from '../components/CtaProductores.astro';
+import Photo from '../components/Photo.astro';
+import { getImg } from '../lib/img.js';
 import { getPosts, fmtDate } from '../lib/posts.js';
 import { RUBRICAS, SITE } from '../lib/site.js';
 export function getStaticPaths() {
@@ -11,13 +13,15 @@ const { post } = Astro.props;
 const all = getPosts();
 const related = all.filter((p) => p !== post && p.rubrica === post.rubrica).concat(all.filter((p) => p !== post && p.rubrica !== post.rubrica && p.tags?.some((t) => post.tags?.includes(t) && t !== 'Guías'))).slice(0, 3);
 const rub = RUBRICAS[post.rubrica];
-const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: post.description, datePublished: post.date.toISOString(), dateModified: (post.updated ? new Date(post.updated) : post.date).toISOString(), inLanguage: 'es', author: { '@type': 'Person', name: SITE.author, url: `${SITE.url}/autor/med-adel` }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.svg` } }, mainEntityOfPage: `${SITE.url}${post.url}`, articleSection: rub?.nombre, keywords: post.tags?.join(', ') }];
+const og = post.image ? getImg(post.image, 1200)?.src : undefined;
+const ld = [{ '@context': 'https://schema.org', '@type': 'Article', headline: post.title, description: post.description, datePublished: post.date.toISOString(), dateModified: (post.updated ? new Date(post.updated) : post.date).toISOString(), inLanguage: 'es', author: { '@type': 'Person', name: SITE.author, url: `${SITE.url}/autor/med-adel` }, publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: `${SITE.url}/favicon.svg` } }, mainEntityOfPage: `${SITE.url}${post.url}`, ...(post.image ? { image: getImg(post.image, 1200)?.src } : {}), articleSection: rub?.nombre, keywords: post.tags?.join(', ') }];
 ---
-<Base title={post.title.length > 62 ? post.title.split(':')[0] : post.title} description={post.description} path={post.url} type="article" jsonld={ld} breadcrumbs={[{ name: rub?.nombre, url: `/rubrica/${post.rubrica}` }, { name: post.title, url: post.url }]}>
+<Base title={post.title.length > 62 ? post.title.split(':')[0] : post.title} description={post.description} path={post.url} type="article" image={og} jsonld={ld} breadcrumbs={[{ name: rub?.nombre, url: `/rubrica/${post.rubrica}` }, { name: post.title, url: post.url }]}>
   <article class="article">
     <a class="tag" href={`/rubrica/${post.rubrica}`}>{rub?.nombre}</a>
     <h1>{post.title}</h1>
     <p class="lead-meta">Por <a href="/autor/med-adel">{SITE.author}</a> · Publicado el <time datetime={post.date.toISOString()}>{fmtDate(post.date)}</time> · {Math.max(1, Math.round(post.words / 220))} min de lectura</p>
+    {post.image && <Photo k={post.image} eager />}
     <div class="prose" set:html={post.body} />
   </article>
   <div class="related"><CtaProductores light /></div>

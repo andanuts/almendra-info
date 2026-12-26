@@ -7,7 +7,7 @@ rubrica: produccion-y-cosecha
 tags: ["Producción", "Comunidades autónomas", "Cosecha 2026/27", "Guías", "Estadísticas"]
 permalink: /2026/12/produccion-almendra-comunidades-autonomas.html
 author: Med Adel
-image: null
+image: uruena
 ---
 <p>España es el mayor país del mundo por superficie de almendro, pero su producción está lejos de repartirse de forma homogénea. Detrás de la cifra nacional conviven realidades muy distintas: plantaciones tradicionales de secano con rendimientos muy bajos, nuevos regadíos de alta densidad que ya entran en plena producción y zonas castigadas por la sequía, las heladas o enfermedades como la <i>Xylella fastidiosa</i>. Este artículo recorre, comunidad por comunidad, cuánto se produce, sobre cuánta superficie y con qué perspectivas para la campaña 2026/27.</p>
 
