@@ -3,6 +3,7 @@ id: F01
 title: "Variedades de almendra en España: guía de Marcona, Largueta, Guara, Soleta, Belona y nuevas variedades"
 description: "Guía de las variedades de almendra en España: Marcona, Largueta, Guara, Soleta, Belona, Vairo y Lauranne. Origen, floración y mercado."
 pubDate: 2026-12-01T11:04:23Z
+updated: 2026-12-28T08:30:00Z
 rubrica: variedades
 tags: ["Variedades", "Guías", "Marcona", "Mejora genética", "Producción"]
 permalink: /2026/12/variedades-almendra-espana-guia.html
