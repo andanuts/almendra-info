@@ -46,7 +46,7 @@ image: cielo
 <p>El programa de mejora del IRTA (Cataluña), iniciado en 1975, registró primero <b>Masbovera</b>, <b>Glorieta</b> y <b>Francolí</b> (1992) y, en 2011, cuatro nuevas variedades: <b>Vairo</b>, <b>Constantí</b>, <b>Marinada</b> y <b>Tarraco</b>.</p>
 <ul>
 <li><b>Vairo</b>: autofértil y de floración tardía, ha tenido una difusión muy rápida, con ventas declaradas de más de seis millones de árboles.</li>
-<li><b>Marinada</b> y <b>Tarraco</b>: de floración muy tardía, pero autoestériles, por lo que necesitan una variedad polinizadora.</li>
+<li><b>Marinada</b> y <b>Tarraco</b>: de floración muy tardía. Marinada es autofértil; Tarraco es autoincompatible y necesita una variedad polinizadora.</li>
 <li><b>Constantí</b>: autofértil y de floración tardía.</li>
 </ul>
 <p>El IRTA trabaja además en una nueva Marcona: una variedad genéticamente similar, pero de floración tardía y autocompatible.</p>
@@ -68,7 +68,7 @@ image: cielo
 <tr><td>Belona</td><td>CITA (2005)</td><td>Sí</td><td>Tardía</td><td>Grano tipo Marcona</td></tr>
 <tr><td>Mardía / Vialfas</td><td>CITA</td><td>Sí</td><td>Extratardía</td><td>Zonas frías del interior</td></tr>
 <tr><td>Vairo</td><td>IRTA (2011)</td><td>Sí</td><td>Tardía</td><td>Difusión muy rápida</td></tr>
-<tr><td>Marinada / Tarraco</td><td>IRTA (2011)</td><td>No</td><td>Muy tardía</td><td>Escapan de heladas tardías</td></tr>
+<tr><td>Marinada / Tarraco</td><td>IRTA (2011)</td><td>Marinada sí; Tarraco no</td><td>Muy tardía</td><td>Escapan de heladas tardías</td></tr>
 <tr><td>Lauranne</td><td>Francia</td><td>Sí</td><td>Tardía</td><td>Muy extendida en nuevas plantaciones</td></tr>
 </tbody>
 </table>
