@@ -12,6 +12,10 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.hostname === 'almendra.info') { url.hostname = 'www.almendra.info'; return Response.redirect(url.toString(), 301); }
+    if (url.pathname.length > 1 && url.pathname.endsWith('/') && !url.pathname.startsWith('/.well-known/')) {
+      url.pathname = url.pathname.replace(/\/+$/, '');
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname.endsWith('.html') && url.pathname !== '/index.html') {
       url.pathname = url.pathname.slice(0, -5);
       return Response.redirect(url.toString(), 301);
