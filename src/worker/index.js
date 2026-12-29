@@ -12,6 +12,11 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.hostname === 'almendra.info') { url.hostname = 'www.almendra.info'; return Response.redirect(url.toString(), 301); }
+    if (url.pathname.endsWith('.html') && url.pathname !== '/index.html') {
+      url.pathname = url.pathname.slice(0, -5);
+      return Response.redirect(url.toString(), 301);
+    }
+    if (url.pathname === '/index.html' || url.pathname === '/index') { url.pathname = '/'; return Response.redirect(url.toString(), 301); }
     if (request.method === 'POST' && url.pathname === '/api/visitas') return visitas(env);
     if (url.pathname.startsWith('/api/')) return new Response('Not found', { status: 404 });
     return env.ASSETS.fetch(request);

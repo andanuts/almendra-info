@@ -2,7 +2,7 @@
 import { SITE, NAV } from '../lib/site.js';
 import '../styles/global.css';
 const { title, description = SITE.description, path = Astro.url.pathname, type = 'website', jsonld = [], noindex = false, image = '/og-almendra.png', breadcrumbs = [] } = Astro.props;
-const canonical = new URL(path.replace(/\.html$/, ''), SITE.url).href;
+const canonical = new URL(path.replace(/\.html$/, '').replace(/(^|\/)index$/, '$1'), SITE.url).href;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} — ${SITE.tagline}`;
 const ogImage = new URL(image, SITE.url).href;
 const ld = [
