@@ -3,6 +3,7 @@ id: G02
 title: "Calendario 2027 de la almendra: informes, previsiones de cosecha, ferias y fechas clave del año"
 description: "Las fechas que marcarán el mercado de la almendra en 2027: informes del Almond Board, previsión del USDA, estimaciones españolas, mesa sectorial del MAPA, ferias y ciclo del cultivo."
 pubDate: 2026-12-31T08:15:00Z
+updated: 2027-01-02T08:10:00Z
 rubrica: mercado-y-precios
 tags: ["Calendario", "Mercado", "California", "Ferias", "Previsiones", "2027"]
 permalink: /2026/12/calendario-2027-almendra.html
@@ -72,7 +73,7 @@ image: alora
 <li><b>Anuga</b> (Colonia, 9 a 13 de octubre de 2027), una de las grandes ferias mundiales de alimentación, de nuevo con pabellón del INC.</li>
 </ul>
 
-<p>Dos encuentros técnicos españoles que hemos seguido este año, DemoAlmendro y el Fórum Almendro y Pistacho, aún no han anunciado sus fechas de 2027. En 2026 se celebraron en junio y noviembre, respectivamente, como explicamos en <a href="/2026/12/almendro-2026-rentabilidad-riego-mecanizacion">el repaso de las jornadas técnicas del año</a>. Alimentaria (Barcelona) y SIAL (París), que celebraron edición en 2026, son bienales y no tendrán edición en 2027.</p>
+<p>Dos encuentros técnicos españoles que hemos seguido este año, DemoAlmendro y el Fórum Almendro y Pistacho, aún no han anunciado sus fechas de 2027. En 2026 se celebraron en junio y noviembre, respectivamente, como explicamos en <a href="/2026/12/almendro-2026-rentabilidad-riego-mecanizacion">el repaso de las jornadas técnicas del año</a>. Alimentaria (Barcelona) y SIAL (París), que celebraron edición en 2026, son bienales y no tendrán edición en 2027: Alimentaria ya comercializa su edición de 2028, prevista del 20 al 23 de marzo, y SIAL volverá del 22 al 26 de octubre de 2028.</p>
 
 <h2>Otras fechas a tener en cuenta</h2>
 
@@ -89,6 +90,8 @@ image: alora
 <li>USDA-NASS. <a href="https://data.nass.usda.gov/Statistics_by_State/California/Publications/Specialty_and_Other_Releases/Almond/Forecast/202505almpd.pdf">2025 California Almond Forecast</a> (12 de mayo de 2025).</li>
 <li>International Nut and Dried Fruit Council. <a href="https://inc.nutfruit.org/events/inc-congress/">INC Congress</a> y <a href="https://inc.nutfruit.org/event/">calendario de eventos</a>.</li>
 <li>Fruit Logistica. <a href="https://www.fruitlogistica.com/es/">Fruit Logistica, 3-5 de febrero de 2027</a>.</li>
+<li>Alimentaria. <a href="https://www.alimentaria.com/en/book-your-space-28/">Exhibitor offer 2028</a>.</li>
+<li>SIAL Paris. <a href="https://www.sialparis.com/en/pratical-info/dates-venue-opening-times">Dates, venue, opening times</a>.</li>
 <li>IFEMA. <a href="https://www.ifema.es/fruit-attraction/notas-prensa/reunion-comite">Fruit Attraction prepara su edición de 2027</a> (4 de diciembre de 2026).</li>
 <li>Ministerio de Agricultura, Pesca y Alimentación. Notas de prensa de las mesas sectoriales de frutos secos de <a href="https://mapa.gob.es/es/prensa/241022mesasectorialfrutossecos_tcm30-695729.pdf">2024</a>, <a href="https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2025/25-11-11-mesa-sectorial-frutos-secos.pdf">2025</a> y <a href="https://www.mapa.gob.es/dam/mapa/contenido/prensa/notas-de-prensa/documentos/documentos-2026/26-11-05-sectorial-frutos-secos.pdf">2026</a>.</li>
 </ul>
